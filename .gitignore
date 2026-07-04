@@ -1,0 +1,20 @@
+# Environment / secrets
+.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Personal data — don't commit your real resume
+resume.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+*.log
